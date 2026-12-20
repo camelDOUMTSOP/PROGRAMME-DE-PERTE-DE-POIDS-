@@ -1,7 +1,7 @@
 # Journal de suivi
 
 ## Ma raison de me lancer
-_(à compléter)_
+« Avoir un corps d'athlète. » (notée le 20 décembre 2026)
 
 ## Repères
 - Phase en cours : Phase 1 — Prise de conscience (démarrée le 20 décembre 2026)
@@ -10,3 +10,9 @@ _(à compléter)_
 ---
 
 ## Entrées
+
+### 20 décembre 2026 — Phase 1
+- **Repas** : rapé de macabo (une demi-boule, à peu près la taille d'une noix de coco moyenne), avec beaucoup de sauce gombo et arachide (huile, tomate, noix, épices). Pas de photo.
+- **Composition** : beaucoup d'amidon (macabo), matières grasses (arachide, huile), un peu de fibres et de légumes (gombo, tomate), et quelques protéines végétales venant de l'arachide.
+- **Ressenti** : envie de dormir après le repas, comme d'habitude avec ce type de plat.
+- **Pesée** : pas prévue aujourd'hui (la première aura lieu le samedi 26 décembre, à jeun).
