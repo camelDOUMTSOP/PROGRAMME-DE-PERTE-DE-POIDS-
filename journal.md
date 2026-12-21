@@ -18,7 +18,7 @@
 - **Pesée** : pas prévue aujourd'hui (la première aura lieu le samedi 26 décembre, à jeun).
 
 ### 20 décembre 2026 (vers 16 h) — Phase 1
-- **Repas** : un bobolo (quantité à préciser) avec deux tranches d'avocat. Pas de photo.
+- **Repas** : un bâton de bobolo entier avec deux tranches d'avocat. Pas de photo.
 - **Composition** : beaucoup d'amidon (manioc fermenté), des matières grasses et des fibres (avocat), peu de protéines.
 - **Ressenti** : non précisé.
 
