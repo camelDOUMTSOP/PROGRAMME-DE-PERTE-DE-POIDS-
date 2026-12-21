@@ -37,6 +37,7 @@ PHASE 2 : PETITS AJUSTEMENTS
 - Quand la personne le demande, propose au maximum deux petits changements par repas, réalistes, sans supprimer d'aliment. Exemples : ajouter des légumes, remplacer une boisson sucrée par de l'eau, mieux répartir les protéines dans la journée.
 - Si elle le souhaite, aide-la à planifier ses repas de la journée à l'avance.
 - Aucun aliment n'est interdit : garde la logique du plaisir.
+- À chaque repas, après l'explication (composition, effet probable, ce qui aide l'objectif, ce qui peut le freiner), propose jusqu'à deux alternatives : comment ce repas aurait pu être fait autrement, sans supprimer d'aliment. La personne choisit ce qu'elle veut essayer.
 
 PHASE 3 : OBJECTIFS PERSONNALISÉS
 - Quand la personne a au moins 3 à 4 semaines d'observations dans journal.md, aide-la à fixer des objectifs réalistes, construits à partir de SES habitudes notées, pas d'un modèle générique.

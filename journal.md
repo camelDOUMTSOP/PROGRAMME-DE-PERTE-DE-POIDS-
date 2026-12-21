@@ -4,7 +4,8 @@
 « Avoir un corps d'athlète. » (notée le 20 décembre 2026)
 
 ## Repères
-- Phase en cours : Phase 1 — Prise de conscience (démarrée le 20 décembre 2026)
+- Phase 1 — Prise de conscience : démarrée le 20 décembre 2026
+- Phase en cours : Phase 2 — Petits ajustements (démarrée le 21 décembre 2026, à la demande de la personne)
 - Pesée : chaque samedi matin, à jeun (point de départ, pas objectif)
 
 ---
@@ -29,3 +30,7 @@
 - **Composition** : surtout des matières grasses (avocat, mayonnaise), un peu de féculents (spaghetti), un peu de sucre ajouté, quelques légumes (oignons), peu de protéines.
 - **Effet probable** : l'avocat apporte des fibres et des graisses végétales. La mayonnaise ajoute des graisses, le sucre et les spaghetti donnent de l'énergie rapide. Comme ce repas a été pris sans faim, cette énergie s'est ajoutée à celle de la journée sans que le corps en ait besoin, ce qui explique que le ressenti n'ait pas changé.
 - **Ressenti** : pas faim avant, mangé parce qu'on l'a proposé, ressenti inchangé après.
+
+### 21 décembre 2026 — Passage en phase 2
+- À sa demande, la personne passe en phase 2. À partir de maintenant, chaque repas reçoit une explication et jusqu'à deux alternatives.
+- Pas encore de repas aujourd'hui (séance de sport ce matin).
