@@ -53,4 +53,4 @@
 - **Composition** : féculents (farine), matières grasses (friture), sucre ajouté, presque pas de protéines ni de fibres.
 - **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend, la satiété dure peu.
 - **Alternatives proposées** : les accompagner d'une source de protéines (œuf, yaourt, lait, arachides) ; en garder une partie pour le lendemain ou les partager.
-- **Ressenti** : non précisé.
+- **Ressenti** : pas faim, les beignets étaient là et ont été mangés.
