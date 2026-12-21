@@ -33,3 +33,17 @@
 
 ### 21 décembre 2026 — Passage en phase 2
 - À sa demande, la personne passe en phase 2. À partir de maintenant, chaque repas reçoit une explication et jusqu'à deux alternatives.
+
+### 21 décembre 2026 (vers 9 h) — Phase 2
+- **Repas** : un peu de frites de plantain mûr. Pas de photo.
+- **Composition** : féculent naturellement sucré (plantain mûr) et matières grasses (friture), quelques fibres, presque pas de protéines.
+- **Effet probable** : énergie rapide qui cale peu de temps.
+- **Alternatives proposées** : ajouter un œuf ou des haricots à côté ; de temps en temps, le plantain bouilli ou braisé plutôt que frit.
+- **Ressenti** : non précisé.
+
+### 21 décembre 2026 (vers 14 h) — Phase 2
+- **Repas** : water fufu (4 morceaux fins, d'environ 5-6 cm de long) avec de l'eru (waterleaf, okok), de la peau (kanda) et de l'huile rouge. Pas de photo.
+- **Composition** : amidon (manioc fermenté), beaucoup de légumes verts et de fibres (feuilles), matières grasses (huile rouge), quelques protéines (peau, surtout du collagène).
+- **Effet probable** : un repas qui rassasie bien grâce aux feuilles et à l'huile. Il est assez dense en énergie à cause de l'huile rouge, et contient peu de protéines utiles pour les muscles.
+- **Alternatives proposées** : ajouter du poisson fumé ou du bœuf dans l'eru ; un peu plus d'eru et un peu moins de fufu dans l'assiette.
+- **Ressenti** : non précisé.
