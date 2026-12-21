@@ -21,7 +21,7 @@
 ### 20 décembre 2026 (vers 16 h) — Phase 1
 - **Repas** : un bâton de bobolo entier avec deux tranches d'avocat. Pas de photo.
 - **Composition** : beaucoup d'amidon (manioc fermenté), des matières grasses et des fibres (avocat), peu de protéines.
-- **Effet probable** : le manioc fermenté donne de l'énergie assez rapidement, mais apporte presque pas de protéines et peu de fibres. L'avocat ajoute des fibres et des graisses végétales qui prolongent la satiété. Un bâton entier représente une portion dense en amidon, et la faim peut revenir assez vite.
+- **Effet probable** : le manioc fermenté donne de l'énergie assez rapidement, mais n'apporte presque pas de protéines et peu de fibres. L'avocat ajoute des fibres et des graisses végétales qui prolongent la satiété. Un bâton entier représente une portion dense en amidon, et la faim peut revenir assez vite.
 - **Ressenti** : non précisé.
 
 ### 20 décembre 2026 (vers 19 h 20) — Phase 1
