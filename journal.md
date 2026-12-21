@@ -48,7 +48,7 @@
 - **Alternatives proposées** : ajouter du poisson fumé ou du bœuf dans l'eru ; un peu plus d'eru et un peu moins de fufu dans l'assiette.
 - **Ressenti** : non précisé.
 
-### 21 décembre 2026 (vers 19 h 40, heure de la photo) — Phase 2
+### 21 décembre 2026 (vers 20 h 42) — Phase 2
 - **Repas** : 3 beignets sucrés (pâte frite roulée dans le sucre). Photo : photos/2026-12-21_beignets.jpg
 - **Composition** : féculents (farine), matières grasses (friture), sucre ajouté, presque pas de protéines ni de fibres.
 - **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend, la satiété dure peu.
