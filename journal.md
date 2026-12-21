@@ -33,4 +33,3 @@
 
 ### 21 décembre 2026 — Passage en phase 2
 - À sa demande, la personne passe en phase 2. À partir de maintenant, chaque repas reçoit une explication et jusqu'à deux alternatives.
-- Pas encore de repas aujourd'hui (séance de sport ce matin).
