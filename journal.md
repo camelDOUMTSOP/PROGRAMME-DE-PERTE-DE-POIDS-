@@ -21,3 +21,8 @@
 - **Repas** : un bobolo (quantité à préciser) avec deux tranches d'avocat. Pas de photo.
 - **Composition** : beaucoup d'amidon (manioc fermenté), des matières grasses et des fibres (avocat), peu de protéines.
 - **Ressenti** : non précisé.
+
+### 20 décembre 2026 (vers 19 h 20) — Phase 1
+- **Repas** : un petit bol de purée d'avocat (avocat, un peu de vinaigre, de mayonnaise, de sucre, des oignons) avec un peu de spaghetti. Pas de photo.
+- **Composition** : surtout des matières grasses (avocat, mayonnaise), un peu de féculents (spaghetti), un peu de sucre ajouté, quelques légumes (oignons), peu de protéines.
+- **Ressenti** : pas faim avant, mangé parce qu'on l'a proposé, ressenti inchangé après.
