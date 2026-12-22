@@ -54,3 +54,10 @@
 - **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend, la satiété dure peu.
 - **Alternatives proposées** : les accompagner d'une source de protéines (œuf, yaourt, lait, arachides) ; en garder une partie pour le lendemain ou les partager.
 - **Ressenti** : pas faim, les beignets étaient là et ont été mangés.
+
+### 22 décembre 2026 (vers 7 h 20, heure de la photo) — Phase 2
+- **Repas** : 8 beignets de farine frits, une portion de haricots rouges avec un peu de piment (celle de la photo), une tasse de bouillie légèrement sucrée. Photo : photos/2026-12-22_beignets-haricots-bouillie.jpg
+- **Composition** : beaucoup de féculents et de matières grasses (beignets frits), protéines végétales et fibres (haricots), amidon et un peu de sucre ajouté (bouillie).
+- **Effet probable** : les haricots rassasient longtemps et apportent des protéines utiles pour les muscles. Les 8 beignets et la bouillie représentent une grosse quantité d'amidon et de friture d'un coup, ce qui peut provoquer une baisse d'énergie dans la matinée.
+- **Alternatives proposées** : plus de haricots et moins de beignets (3 ou 4) ; une bouillie un peu moins sucrée, ou avec un peu de lait.
+- **Ressenti** : non précisé.
