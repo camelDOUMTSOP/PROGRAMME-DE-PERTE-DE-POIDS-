@@ -60,4 +60,4 @@
 - **Composition** : beaucoup de féculents et de matières grasses (beignets frits), protéines végétales et fibres (haricots), amidon et un peu de sucre ajouté (bouillie).
 - **Effet probable** : les haricots rassasient longtemps et apportent des protéines utiles pour les muscles. Les 8 beignets et la bouillie représentent une grosse quantité d'amidon et de friture d'un coup, ce qui peut provoquer une baisse d'énergie dans la matinée.
 - **Alternatives proposées** : plus de haricots et moins de beignets (3 ou 4) ; une bouillie un peu moins sucrée, ou avec un peu de lait.
-- **Ressenti** : non précisé.
+- **Ressenti** : un peu faim avant le repas.
