@@ -104,3 +104,10 @@
 - **Effet probable** : pris juste après le pain et les brochettes, ce deuxième repas s'ajoute au premier ; la satiété met souvent 20 minutes environ à se faire sentir.
 - **Alternatives proposées** : attendre 20 minutes après un premier repas pour vérifier si la faim est toujours là ; ajouter des légumes (oignons, poivrons, carottes) dans les spaghetti.
 - **Ressenti** : non précisé.
+
+### 24 décembre 2026 (vers 13 h) — Phase 2
+- **Repas** : une canne à sucre, puis 10 à 15 minutes plus tard une glace. Pas de photo.
+- **Composition** : sucres naturels et un peu de fibres (canne à sucre) ; sucre ajouté et matières grasses (glace).
+- **Effet probable** : beaucoup de sucre rapide d'un coup, avec une montée puis une redescente d'énergie. Peu rassasiant.
+- **Alternatives proposées** : garder l'un des deux pour plus tard dans la journée ; choisir un fruit frais (ananas, papaye, orange) à la place d'un des deux de temps en temps.
+- **Ressenti** : non précisé.
