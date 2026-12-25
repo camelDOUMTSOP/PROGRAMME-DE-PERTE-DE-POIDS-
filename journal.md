@@ -63,14 +63,14 @@
 - **Ressenti** : un peu faim avant le repas.
 
 ### 22 décembre 2026 (vers 11 h) — Phase 2
-- **Repas** : quelques bouchées de mouton. Pas de photo.
+- **Repas** : une dizaine de petits morceaux de mouton. Pas de photo.
 - **Composition** : protéines animales et matières grasses.
-- **Effet probable** : une petite quantité qui cale sans alourdir. Les protéines sont utiles pour les muscles.
+- **Effet probable** : une bonne portion de protéines, utiles pour les muscles et qui rassasient. Selon le morceau, la part de gras peut être importante.
 - **Alternative proposée** : à un repas principal, associer le mouton avec des légumes ou des haricots.
 - **Ressenti** : non précisé.
 
 ### 22 décembre 2026 (vers 17 h) — Phase 2
-- **Repas** : un peu de sauce tomate au poisson, avec du « melon » (à préciser : le fruit, ou les graines de melon / egusi). Pas de photo.
-- **Composition** : légumes (tomate), protéines (poisson), un peu de matières grasses (huile de la sauce).
+- **Repas** : un peu de sauce tomate au poisson, avec du melon (le fruit), bouilli. Pas de photo.
+- **Composition** : légumes (tomate), protéines (poisson), un peu de matières grasses (huile de la sauce), le melon apporte de l'eau, des fibres et un peu de sucre naturel.
 - **Effet probable** : un repas léger. Le poisson apporte des protéines qui rassasient et sont utiles pour les muscles.
 - **Ressenti** : non précisé.
