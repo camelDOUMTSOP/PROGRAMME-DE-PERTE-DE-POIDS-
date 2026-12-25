@@ -124,7 +124,7 @@
 - **Composition** : protéines (poulet), féculents (plantain, pain au lait), sucre ajouté (lait sucré, pain au lait), quelques légumes (macédoine), matières grasses (mayonnaise, cuisson).
 - **Effet probable** : le grignotage en cuisinant s'additionne sans qu'on le remarque. Le poulet apporte des protéines qui rassasient.
 - **Alternatives proposées** : se servir une vraie assiette et s'asseoir plutôt que picorer en cuisinant ; garder un verre d'eau à portée de main pendant la préparation.
-- **Ressenti** : beaucoup mangé, beaucoup grignoté en préparant la fête.
+- **Ressenti** : non précisé (repas pris en grignotant pendant la préparation de la fête).
 
 ### 25 décembre 2026 (vers 16 h, puis ensuite) — Phase 2 — Jour de fête
 - **Repas** : un peu de riz à la sauce tomate avec des tripes de bœuf sautées (« serviette ») ; ensuite, encore un peu de poulet et de plantain. Pas de photo.
