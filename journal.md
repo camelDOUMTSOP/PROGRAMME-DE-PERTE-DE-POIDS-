@@ -76,7 +76,7 @@
 - **Ressenti** : non précisé.
 
 ### 23 décembre 2026 (vers 10 h) — Phase 2
-- **Repas** : 3 ou 4 petits beignets soufflés, une crêpe, du foléré (jus d'hibiscus ; quantité et sucre à préciser). Pas de photo.
+- **Repas** : 3 ou 4 petits beignets soufflés, une crêpe, une grande tasse de foléré (jus d’hibiscus). Pas de photo.
 - **Composition** : féculents (farine) et matières grasses (friture, crêpe), sucre (crêpe, foléré généralement sucré), presque pas de protéines ni de fibres.
 - **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend. La faim peut revenir assez tôt dans la journée.
 - **Alternatives proposées** : ajouter une source de protéines (œuf, haricots, lait) ; un foléré un peu moins sucré, ou un verre d'eau en plus.
