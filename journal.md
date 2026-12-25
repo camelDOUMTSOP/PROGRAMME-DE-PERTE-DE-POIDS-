@@ -88,3 +88,4 @@
 - **Effet probable** : le yaourt apporte des protéines qui font tenir un peu plus longtemps que les beignets seuls.
 - **Alternatives proposées** : un yaourt nature ou moins sucré quand c'est possible ; ajouter un fruit pour les fibres.
 - **Ressenti** : non précisé.
+- **Note** : ce sont les deux seuls repas du 23 décembre.
