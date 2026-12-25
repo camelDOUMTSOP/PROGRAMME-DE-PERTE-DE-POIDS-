@@ -61,3 +61,16 @@
 - **Effet probable** : les haricots rassasient longtemps et apportent des protéines utiles pour les muscles. Les 8 beignets et la bouillie représentent une grosse quantité d'amidon et de friture d'un coup, ce qui peut provoquer une baisse d'énergie dans la matinée.
 - **Alternatives proposées** : plus de haricots et moins de beignets (3 ou 4) ; une bouillie un peu moins sucrée, ou avec un peu de lait.
 - **Ressenti** : un peu faim avant le repas.
+
+### 22 décembre 2026 (vers 11 h) — Phase 2
+- **Repas** : quelques bouchées de mouton. Pas de photo.
+- **Composition** : protéines animales et matières grasses.
+- **Effet probable** : une petite quantité qui cale sans alourdir. Les protéines sont utiles pour les muscles.
+- **Alternative proposée** : à un repas principal, associer le mouton avec des légumes ou des haricots.
+- **Ressenti** : non précisé.
+
+### 22 décembre 2026 (vers 17 h) — Phase 2
+- **Repas** : un peu de sauce tomate au poisson, avec du « melon » (à préciser : le fruit, ou les graines de melon / egusi). Pas de photo.
+- **Composition** : légumes (tomate), protéines (poisson), un peu de matières grasses (huile de la sauce).
+- **Effet probable** : un repas léger. Le poisson apporte des protéines qui rassasient et sont utiles pour les muscles.
+- **Ressenti** : non précisé.
