@@ -90,3 +90,10 @@
 - **Ressenti** : non précisé.
 - **Note** : ce sont les deux seuls repas du 23 décembre.
 - **Ressenti de la journée** : ça allait le soir du 23 ; en revanche, très forte faim le lendemain matin (jeudi 24).
+
+### 24 décembre 2026 (vers 10 h - 11 h) — Phase 2
+- **Repas** : un pain de 100 francs, 3 brochettes de porc, de la mayonnaise et un peu de condiments. Pas de photo.
+- **Composition** : féculents (pain), protéines et matières grasses (porc), matières grasses (mayonnaise), un peu de légumes (condiments).
+- **Effet probable** : un repas très rassasiant après une forte faim. Les brochettes apportent de bonnes protéines ; le porc et la mayonnaise rendent l'ensemble riche en matières grasses.
+- **Alternatives proposées** : un peu moins de mayonnaise, remplacée par du piment ou des oignons ; ajouter des crudités (tomate, concombre, salade) dans le pain.
+- **Ressenti** : très forte faim avant le repas (après la journée légère du 23).
