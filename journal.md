@@ -111,3 +111,10 @@
 - **Effet probable** : beaucoup de sucre rapide d'un coup, avec une montée puis une redescente d'énergie. Peu rassasiant.
 - **Alternatives proposées** : garder l'un des deux pour plus tard dans la journée ; choisir un fruit frais (ananas, papaye, orange) à la place d'un des deux de temps en temps.
 - **Ressenti** : non précisé.
+
+### 24 décembre 2026 (vers 19 h) — Phase 2
+- **Repas** : une carpe et demie braisée, avec un demi-« macaron » (à préciser : macabo ?). Pas de photo.
+- **Composition** : beaucoup de protéines (poisson), un peu de matières grasses (cuisson à la braise), un peu de féculents (demi-portion d'accompagnement).
+- **Effet probable** : très rassasiant grâce aux protéines, sans la lourdeur d'un plat riche en huile. Utile pour les muscles.
+- **Alternatives proposées** : ajouter des légumes (salade, tomates, oignons, feuilles) à côté du poisson ; avec autant de poisson, une demi-carpe peut parfois suffire si la faim est partie.
+- **Ressenti** : non précisé.
