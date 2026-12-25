@@ -74,3 +74,10 @@
 - **Composition** : légumes (tomate), protéines (poisson), un peu de matières grasses (huile de la sauce), le melon apporte de l'eau, des fibres et un peu de sucre naturel.
 - **Effet probable** : un repas léger. Le poisson apporte des protéines qui rassasient et sont utiles pour les muscles.
 - **Ressenti** : non précisé.
+
+### 23 décembre 2026 (vers 10 h) — Phase 2
+- **Repas** : 3 ou 4 petits beignets soufflés, une crêpe, du foléré (jus d'hibiscus ; quantité et sucre à préciser). Pas de photo.
+- **Composition** : féculents (farine) et matières grasses (friture, crêpe), sucre (crêpe, foléré généralement sucré), presque pas de protéines ni de fibres.
+- **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend. La faim peut revenir assez tôt dans la journée.
+- **Alternatives proposées** : ajouter une source de protéines (œuf, haricots, lait) ; un foléré un peu moins sucré, ou un verre d'eau en plus.
+- **Ressenti** : non précisé.
