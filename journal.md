@@ -89,3 +89,4 @@
 - **Alternatives proposées** : un yaourt nature ou moins sucré quand c'est possible ; ajouter un fruit pour les fibres.
 - **Ressenti** : non précisé.
 - **Note** : ce sont les deux seuls repas du 23 décembre.
+- **Ressenti de la journée** : ça allait le soir du 23 ; en revanche, très forte faim le lendemain matin (jeudi 24).
