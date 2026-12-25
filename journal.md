@@ -81,3 +81,10 @@
 - **Effet probable** : énergie rapide, le sucre dans le sang monte vite puis redescend. La faim peut revenir assez tôt dans la journée.
 - **Alternatives proposées** : ajouter une source de protéines (œuf, haricots, lait) ; un foléré un peu moins sucré, ou un verre d'eau en plus.
 - **Ressenti** : non précisé.
+
+### 23 décembre 2026 (vers 11 h - 12 h) — Phase 2
+- **Repas** : 2 beignets avec une petite bouteille de yaourt. Pas de photo.
+- **Composition** : féculents et matières grasses (beignets frits), protéines et calcium (yaourt), sucre (yaourt souvent sucré).
+- **Effet probable** : le yaourt apporte des protéines qui font tenir un peu plus longtemps que les beignets seuls.
+- **Alternatives proposées** : un yaourt nature ou moins sucré quand c'est possible ; ajouter un fruit pour les fibres.
+- **Ressenti** : non précisé.
