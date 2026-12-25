@@ -99,11 +99,11 @@
 - **Ressenti** : très forte faim avant le repas (après la journée légère du 23).
 
 ### 24 décembre 2026 (vers 11 h 30, 15 à 30 minutes après les brochettes) — Phase 2
-- **Repas** : spaghetti sautés avec des boulettes de viande (quantité à préciser). Pas de photo.
+- **Repas** : spaghetti sautés (une assiette plate, pas terminée) avec 3 boulettes de viande. Pas de photo.
 - **Composition** : féculents (spaghetti), protéines et matières grasses (boulettes de viande, huile de cuisson).
 - **Effet probable** : pris juste après le pain et les brochettes, ce deuxième repas s'ajoute au premier ; la satiété met souvent 20 minutes environ à se faire sentir.
 - **Alternatives proposées** : attendre 20 minutes après un premier repas pour vérifier si la faim est toujours là ; ajouter des légumes (oignons, poivrons, carottes) dans les spaghetti.
-- **Ressenti** : non précisé.
+- **Ressenti** : n'avait plus très faim, et s'est arrêtée avant la fin de l'assiette.
 
 ### 24 décembre 2026 (vers 13 h) — Phase 2
 - **Repas** : une canne à sucre, puis 10 à 15 minutes plus tard une glace. Pas de photo.
