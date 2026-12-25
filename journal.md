@@ -97,3 +97,10 @@
 - **Effet probable** : un repas très rassasiant après une forte faim. Les brochettes apportent de bonnes protéines ; le porc et la mayonnaise rendent l'ensemble riche en matières grasses.
 - **Alternatives proposées** : un peu moins de mayonnaise, remplacée par du piment ou des oignons ; ajouter des crudités (tomate, concombre, salade) dans le pain.
 - **Ressenti** : très forte faim avant le repas (après la journée légère du 23).
+
+### 24 décembre 2026 (vers 11 h 30, 15 à 30 minutes après les brochettes) — Phase 2
+- **Repas** : spaghetti sautés avec des boulettes de viande (quantité à préciser). Pas de photo.
+- **Composition** : féculents (spaghetti), protéines et matières grasses (boulettes de viande, huile de cuisson).
+- **Effet probable** : pris juste après le pain et les brochettes, ce deuxième repas s'ajoute au premier ; la satiété met souvent 20 minutes environ à se faire sentir.
+- **Alternatives proposées** : attendre 20 minutes après un premier repas pour vérifier si la faim est toujours là ; ajouter des légumes (oignons, poivrons, carottes) dans les spaghetti.
+- **Ressenti** : non précisé.
