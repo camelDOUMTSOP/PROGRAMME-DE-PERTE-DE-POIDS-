@@ -113,8 +113,8 @@
 - **Ressenti** : non précisé.
 
 ### 24 décembre 2026 (vers 19 h) — Phase 2
-- **Repas** : une carpe et demie braisée, avec du bobolo (sans doute un demi-bâton, à confirmer), de la mayonnaise, de la sauce condiment verte et du piment. Pas de photo.
-- **Composition** : beaucoup de protéines (poisson), amidon (bobolo), matières grasses (mayonnaise, cuisson à la braise), un peu de légumes et d'herbes (sauce verte, piment).
+- **Repas** : une carpe et demie braisée et un demi-maquereau, avec du bobolo, de la mayonnaise, de la sauce condiment verte et du piment. Pas de photo.
+- **Composition** : beaucoup de protéines (carpe, maquereau ; le maquereau apporte aussi des oméga-3), amidon (bobolo), matières grasses (mayonnaise, cuisson à la braise), un peu de légumes et d'herbes (sauce verte, piment).
 - **Effet probable** : très rassasiant grâce aux protéines, sans la lourdeur d'un plat riche en huile. Utile pour les muscles.
 - **Alternatives proposées** : ajouter des légumes (salade, tomates, oignons, feuilles) à côté du poisson ; avec autant de poisson, une demi-carpe peut parfois suffire si la faim est partie.
 - **Ressenti** : non précisé.
