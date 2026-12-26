@@ -131,3 +131,11 @@
 - **Composition** : féculents (riz, plantain), protéines (tripes, poulet), légumes (tomate), matières grasses (huile de cuisson).
 - **Effet probable** : riche en protéines, rassasiant. L'huile du sauté rend le plat plus riche.
 - **Ressenti** : non précisé.
+
+### 25 décembre 2026 (vers 20 h) — Phase 2 — Jour de fête
+- **Repas** : poulet (plusieurs morceaux) avec une sauce verte aux herbes, plantain mûr frit, et un verre moitié whisky, moitié jus de grenadine. Photo : photos/2026-12-25_poulet-plantain-soir.jpg
+- **Boissons de la journée** : environ 1,5 à 2 litres de jus.
+- **Composition** : protéines (poulet), herbes et un peu de légumes (sauce verte), féculent et matières grasses (plantain frit), alcool et sucre (whisky, grenadine, jus).
+- **Effet probable** : le poulet rassasie bien. L'alcool et les jus apportent beaucoup d'énergie sous forme liquide, qui ne rassasie pas ; l'alcool peut aussi ouvrir l'appétit et perturber le sommeil.
+- **Alternatives proposées** : alterner chaque verre de jus ou d'alcool avec un verre d'eau ; couper le jus avec de l'eau pour garder le goût avec moins de sucre.
+- **Ressenti** : non précisé.
