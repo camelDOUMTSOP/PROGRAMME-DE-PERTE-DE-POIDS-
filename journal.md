@@ -7,6 +7,7 @@
 - Phase 1 — Prise de conscience : démarrée le 20 décembre 2026
 - Phase en cours : Phase 2 — Petits ajustements (démarrée le 21 décembre 2026, à la demande de la personne)
 - Pesée : chaque samedi matin, à jeun (point de départ, pas objectif)
+- Dernière pesée : 78,3 kg le samedi 26 décembre 2026 (point de départ)
 
 ---
 
@@ -139,3 +140,6 @@
 - **Effet probable** : le poulet rassasie bien. L'alcool et les jus apportent beaucoup d'énergie sous forme liquide, qui ne rassasie pas ; l'alcool peut aussi ouvrir l'appétit et perturber le sommeil.
 - **Alternatives proposées** : alterner chaque verre de jus ou d'alcool avec un verre d'eau ; couper le jus avec de l'eau pour garder le goût avec moins de sucre.
 - **Ressenti** : non précisé.
+
+### 26 décembre 2026 (samedi matin, à jeun) — Pesée
+- **Pesée** : 78,3 kg. Première pesée, notée comme point de départ, pas comme objectif. Elle a eu lieu le lendemain d'un jour de fête : le sel et les boissons sucrées peuvent faire varier le chiffre de quelques centaines de grammes à cause de l'eau retenue.
