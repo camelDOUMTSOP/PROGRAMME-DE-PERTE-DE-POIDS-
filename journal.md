@@ -152,7 +152,7 @@
 - **Ressenti** : non précisé.
 
 ### 26 décembre 2026 (dans la journée, au travail) — Phase 2
-- **Repas** : un peu de macédoine avec du pain mouillé ; 2 à 3 bouteilles de jus glacé, puis encore du jus (type et taille des bouteilles à préciser). Pas de photo.
+- **Repas** : un peu de macédoine avec du pain mouillé ; 2 à 3 bouteilles de jus glacé d’un demi-litre, puis encore environ la moitié d’une bouteille d’un litre (type de jus à préciser). Pas de photo.
 - **Composition** : quelques légumes (macédoine), matières grasses et sucre (mayonnaise, lait sucré de la macédoine), féculents (pain), beaucoup de sucre liquide (jus).
 - **Effet probable** : beaucoup de sucre sous forme de boisson, qui ne rassasie pas.
 - **Alternatives proposées** : alterner jus et eau ; couper le jus avec de l'eau fraîche.
