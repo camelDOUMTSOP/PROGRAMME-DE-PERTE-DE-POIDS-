@@ -157,3 +157,10 @@
 - **Effet probable** : beaucoup de sucre sous forme de boisson, qui ne rassasie pas.
 - **Alternatives proposées** : alterner jus et eau ; couper le jus avec de l'eau fraîche.
 - **Ressenti** : non précisé.
+
+### 26 décembre 2026 (soir) — Phase 2
+- **Repas** : une assiette moyenne de riz avec un peu de poulet. Pas de photo.
+- **Composition** : féculents (riz), protéines (poulet).
+- **Effet probable** : le poulet apporte les protéines qui manquaient dans la journée, utiles après le sport du matin. Le riz donne de l'énergie.
+- **Alternatives proposées** : un peu plus de poulet et un peu moins de riz ; ajouter des légumes (sauce tomate, légumes sautés, feuilles).
+- **Ressenti** : non précisé.
