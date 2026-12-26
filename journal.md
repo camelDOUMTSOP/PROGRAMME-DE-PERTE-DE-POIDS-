@@ -143,3 +143,17 @@
 
 ### 26 décembre 2026 (samedi matin, à jeun) — Pesée
 - **Pesée** : 78,3 kg. Première pesée, notée comme point de départ, pas comme objectif. Elle a eu lieu le lendemain d'un jour de fête : le sel et les boissons sucrées peuvent faire varier le chiffre de quelques centaines de grammes à cause de l'eau retenue.
+
+### 26 décembre 2026 (matin, au retour du sport) — Phase 2
+- **Repas** : purée d'avocat (avocat, vinaigre, mayonnaise, beaucoup de lait sucré) avec du pain mouillé ; peut-être aussi de la salade de pâtes (à préciser). Pas de photo.
+- **Composition** : graisses végétales et fibres (avocat), matières grasses (mayonnaise), sucre ajouté (lait sucré), féculents (pain, pâtes éventuelles), peu de protéines.
+- **Effet probable** : de l'énergie après le sport, mais peu de protéines pour aider les muscles à récupérer.
+- **Alternatives proposées** : après le sport, ajouter une source de protéines (œuf, haricots, poisson, yaourt nature) ; mettre moins de lait sucré dans la purée.
+- **Ressenti** : non précisé.
+
+### 26 décembre 2026 (dans la journée, au travail) — Phase 2
+- **Repas** : un peu de macédoine avec du pain mouillé ; 2 à 3 bouteilles de jus glacé, puis encore du jus (type et taille des bouteilles à préciser). Pas de photo.
+- **Composition** : quelques légumes (macédoine), matières grasses et sucre (mayonnaise, lait sucré de la macédoine), féculents (pain), beaucoup de sucre liquide (jus).
+- **Effet probable** : beaucoup de sucre sous forme de boisson, qui ne rassasie pas.
+- **Alternatives proposées** : alterner jus et eau ; couper le jus avec de l'eau fraîche.
+- **Ressenti** : non précisé.
